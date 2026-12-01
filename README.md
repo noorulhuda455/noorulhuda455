@@ -2,10 +2,6 @@
 
 ## Hi there! ✨ 
 
-My name in Noor and I am a masters student at the University of Pennsylvania studying Artificial Intelligence. 📚
-
-I am interested in AI & Data with security! 🌟
-
 I am currently working on Welcome Vision, an app designed to make patient feedback and check-ins engaging and accessible for everyone. 👁️
 
 
@@ -30,3 +26,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+My name in Noor and I am a masters student at the University of Pennsylvania studying Artificial Intelligence. 📚
+
+I am interested in AI & Data with security! 🌟
