@@ -1,8 +1,8 @@
 ## Hi there! ✨ 
 
-My name in Noor and I am a current student at Pace University majoring in Computer Science with a minor in Mathematics. 📚
+My name in Noor and I am a masters student at the University of Pennsylvania studying Artificial Intelligence. 📚
 
-I am interested in Software Engineering, Artificial Intelligence, Cybersecurity, UX/UI, and more. 🌟
+I am interested in AI & Data with security! 🌟
 
 I am currently working on Welcome Vision, an app designed to make patient feedback and check-ins engaging and accessible for everyone. 👁️
 
