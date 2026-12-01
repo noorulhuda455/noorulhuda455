@@ -4,7 +4,7 @@
 
 I am currently working on Welcome Vision, an app designed to make patient feedback and check-ins engaging and accessible for everyone. 
 
-⚡ Fun fact: I love experimenting with dessert recipes just as much as AI projects.
+Fun fact: I love experimenting with dessert recipes just as much as AI projects.
 
 <!--
 **noorulhuda455/noorulhuda455** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
