@@ -1,3 +1,5 @@
+![Hi, I'm Noor — AI master's student at UPenn. AI, Data & Security.](banner.png)
+
 ## Hi there! ✨ 
 
 My name in Noor and I am a masters student at the University of Pennsylvania studying Artificial Intelligence. 📚
